@@ -152,6 +152,10 @@ streamlit run app.py
 ```
 
 ---
+## Screenshot
+<img width="1868" height="840" alt="Screenshot 2026-07-14 134632" src="https://github.com/user-attachments/assets/28f1c4c9-a20d-4fd5-a218-6476f1f9f1b4" />
+<img width="1858" height="798" alt="Screenshot 2026-07-14 134731" src="https://github.com/user-attachments/assets/67a4cef4-eefc-46e7-b01a-6beaaf0521ae" />
+
 
 ## Output Features
 
